@@ -1,11 +1,13 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
 import { ContainerScroll } from "@/components/ui/container-scroll-animation";
+import { AetherFlowBackground } from "@/components/ui/aether-flow-background";
 import { SiteNav } from "@/src/components/site-nav";
 import "@/src/index.css";
 
 function Biodata() {
   return <>
+    <AetherFlowBackground />
     <div className="document-page">
     <header className="document-titlebar"><p className="editorial-section-label">PORTFOLIO / BIO-DATA</p><h1>My Bio-data</h1></header>
     <SiteNav />

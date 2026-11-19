@@ -1,6 +1,7 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
 import heroPortrait from "@/assets/samarth-hero-reference-edit.png";
+import { AetherFlowBackground } from "@/components/ui/aether-flow-background";
 
 const projects = [
   { number: "01", title: "Student Management System", tags: "Python · Database Management" },
@@ -33,6 +34,7 @@ function FolderCard() {
 
 function Home() {
   return <>
+    <AetherFlowBackground />
     <main className="editorial-home">
       <section className="editorial-frame" id="home" aria-label="Portfolio hero">
         <img className="editorial-portrait" src={heroPortrait} alt="Black-and-white portrait of Samarth A Kulkarni" />

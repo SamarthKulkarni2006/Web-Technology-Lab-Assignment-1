@@ -6,7 +6,11 @@
 
 body {
   min-width: 320px;
+  background-color: #eaeaea;
 }
+
+#root { min-height: 100vh; }
+.aether-flow-background { position: fixed; z-index: 2; inset: 0; display: block; width: 100vw; height: 100vh; opacity: 0.48; pointer-events: none; }
 
 .site-nav-wrap {
   background: #222;
@@ -195,9 +199,9 @@ body {
 }
 
 /* Editorial portfolio home inspired by the supplied reference */
-.editorial-home { overflow: hidden; min-height: 100vh; padding: 34px 24px 0; color: #111; background: #ededed; }
-.editorial-frame { position: relative; isolation: isolate; width: min(1480px, 86vw); height: clamp(560px, 82vh, 850px); margin: 55px auto 118px; overflow: hidden; border: 4px solid #090909; border-radius: 25px; background: #dadada; box-shadow: 22px 22px 52px rgba(0, 0, 0, 0.18), inset 0 0 0 7px #f7f7f7; }
-.editorial-portrait { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; border-radius: 0; object-fit: cover; object-position: 51% 40%; filter: grayscale(1); }
+.editorial-home { position: relative; z-index: 1; overflow: hidden; min-height: 100vh; padding: 34px 24px 0; color: #111; background: transparent; }
+.editorial-frame { position: relative; isolation: isolate; width: min(1480px, 86vw); height: clamp(560px, 85vh, 880px); margin: 55px auto 118px; overflow: hidden; border: 4px solid #090909; border-radius: 25px; background: #dadada; box-shadow: 22px 22px 52px rgba(0, 0, 0, 0.18), inset 0 0 0 7px #f7f7f7; }
+.editorial-portrait { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; border-radius: 0; object-fit: cover; object-position: 56% 40%; filter: grayscale(1); }
 .editorial-image-wash { position: absolute; z-index: -1; inset: 0; border-radius: 0; background: linear-gradient(90deg, rgba(239, 239, 239, 0.82) 0%, rgba(239, 239, 239, 0.22) 39%, rgba(239, 239, 239, 0.04) 75%), linear-gradient(0deg, rgba(235, 235, 235, 0.56), transparent 35%); }
 .editorial-nav { position: absolute; z-index: 5; top: 20px; right: 22px; left: 22px; display: flex; align-items: center; justify-content: flex-start; gap: 28px; padding: 0; background: transparent; text-align: left; }
 .editorial-nav a { margin: 0; color: #141414; font-size: 15px; font-weight: 550; text-decoration: none; }
@@ -260,7 +264,7 @@ body {
 @media (max-width: 700px) {
   .editorial-home { padding: 12px 10px 0; }
   .editorial-frame { width: calc(100vw - 28px); height: 650px; min-height: 650px; margin: 22px auto 86px; border-width: 3px; border-radius: 20px; box-shadow: 14px 16px 35px rgba(0, 0, 0, 0.16), inset 0 0 0 5px #f7f7f7; }
-  .editorial-portrait { inset: 5px; width: calc(100% - 10px); height: calc(100% - 10px); object-position: 55% 50%; }
+  .editorial-portrait { inset: 5px; width: calc(100% - 10px); height: calc(100% - 10px); object-position: 59% 50%; }
   .editorial-image-wash { inset: 5px; background: linear-gradient(90deg, rgba(239,239,239,.78), rgba(239,239,239,.16) 78%), linear-gradient(0deg, rgba(235,235,235,.7), transparent 45%); }
   .editorial-nav { top: 17px; right: 14px; left: 14px; gap: 11px; }
   .editorial-nav a { font-size: 12px; }
@@ -287,7 +291,7 @@ body {
 }
 
 /* Resume and bio-data pages share the monochrome editorial portfolio theme */
-.document-page { position: relative; min-height: 100vh; padding-bottom: 1px; color: #151515; background: #ededed; }
+.document-page { position: relative; z-index: 1; min-height: 100vh; padding-bottom: 1px; color: #151515; background: rgba(237, 237, 237, 0.2); }
 .document-titlebar { display: flex; width: min(1150px, 94vw); flex-direction: column; align-items: flex-start; gap: 9px; margin: 0 auto; padding: 42px 18px 25px; color: #111; background: transparent; text-align: left; }
 .document-titlebar .editorial-section-label { margin: 0; }
 .document-titlebar h1 { margin: 0; color: #111; font-size: clamp(38px, 6vw, 66px); font-weight: 600; letter-spacing: -0.07em; line-height: 1; }
